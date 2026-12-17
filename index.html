@@ -1,0 +1,117 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf2df">
+  <title>A little letter for my baby</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="gate screen" id="gate" aria-labelledby="gate-title">
+      <div class="gate-card">
+        <p class="eyebrow">A GIFT FOR NICOLIT</p>
+        <h1 id="gate-title">Secret Letter.<br><em>for my baby only</em></h1>
+        <p class="gate-intro">hmmm ano kaya tohh</p>
+        <form class="password-form" id="password-form">
+          <label for="password">A special day in our life</label>
+          <div class="password-row">
+            <input id="password" name="password" type="password" inputmode="numeric" autocomplete="off" placeholder="Enter the date" aria-describedby="password-error" required>
+            <button type="submit">Open <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="form-error" id="password-error" aria-live="polite"></p>
+        </form>
+        <p class="tiny-note">I made this place just for u ♡</p>
+      </div>
+    </section>
+
+    <section class="home screen is-hidden" id="home" aria-labelledby="home-title">
+      <header class="topbar">
+        <a class="wordmark" href="#home" aria-label="A little love letter home">♡ <span>This is for my baby only</span></a>
+        <button class="text-button" id="lock-button" type="button">i luv ya</button>
+      </header>
+      <div class="hero">
+        <p class="eyebrow">SOMETHING FROM THE HEART</p>
+        <h1 id="home-title">Lots of love,<br><em>delivered just for you.</em></h1>
+        <p class="intro">There’s a letter waiting in the mailbox.<br>And a few favorite moments below.</p>
+        <button class="mailbox-button" id="mailbox-button" type="button" aria-label="Open the mailbox and read your letter">
+          <span class="mailbox-hint">YOU HAVE A LETTER <span aria-hidden="true">↓</span></span>
+          <span class="mailbox-illustration">
+          <svg class="mailbox-art main-mailbox" viewBox="0 0 240 230" aria-hidden="true">
+            <path d="M115 154v57" stroke="#a93660" stroke-width="10" stroke-linecap="round"/>
+            <path d="M70 91c0-25 19-45 44-45h57c20 0 36 16 36 36v75H70z" fill="#ed8eaf" stroke="#5d2435" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M75 91c0-22 16-39 37-39s37 17 37 39v43H75z" fill="#f7c1d1" stroke="#5d2435" stroke-width="3"/>
+            <path d="M80 91c0-18 13-32 31-32s31 14 31 32v36H80z" fill="#fff2e1" stroke="#5d2435" stroke-width="2"/>
+            <path d="M72 120 31 169l50 18 42-49z" fill="#f6b2c7" stroke="#5d2435" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M142 69c13 3 23 14 23 28v21" fill="none" stroke="#ffdce6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M174 101c-8-12-24-2-16 9l16 16 16-16c8-11-8-21-16-9z" fill="#b71938"/>
+            <path d="m63 63 4-5m130 15 7-3m-132 91-8 2m127-99 4-6" stroke="#a93660" stroke-width="2" stroke-linecap="round"/>
+            <path class="mailbox-flap" d="M147 137h45v23h-45z" fill="#e78bab" stroke="#5d2435" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          <span class="flying-letter" aria-hidden="true"><span>♡</span></span>
+          </span>
+          <span class="mailbox-cta">Tap to open your letter <span aria-hidden="true">♡</span></span>
+        </button>
+      </div>
+      <section class="memories" aria-labelledby="memories-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">Our Adventures</p><h2 id="memories-title">Our favorite moments captured</h2></div>
+          <p>17 pieces of us <span aria-hidden="true">♡</span></p>
+        </div>
+        <div class="photo-grid" id="photo-grid" aria-label="Seventeen framed memory illustrations">
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🌷" data-memory-color="#e9c2bd" data-photo="NICOLE WEBSITE PIC 1.jpg" aria-label="View framed memory: Our beginning"><span class="photo-number">01</span><span class="photo-image"><span class="photo-emoji">🌷</span></span><span class="photo-label">Our beginning</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="☀️" data-memory-color="#e9d8aa" data-photo="NICOLE WEBSITE 2.jpg" aria-label="View framed memory: Little adventures"><span class="photo-number">02</span><span class="photo-image"><span class="photo-emoji">☀️</span></span><span class="photo-label">Little adventures</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🧸" data-memory-color="#dfc6d6" data-photo="NICOLE WEBSITE 3.jpg" aria-label="View framed memory: Golden hour"><span class="photo-number">03</span><span class="photo-image"><span class="photo-emoji">🧸</span></span><span class="photo-label">Golden hour</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🍓" data-memory-color="#edc3b4" data-photo="NICOLE WEBSITE 4.jpg" aria-label="View framed memory: Just because"><span class="photo-number">04</span><span class="photo-image"><span class="photo-emoji">🍓</span></span><span class="photo-label">Just because</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🌸" data-memory-color="#dfd5a5" data-photo="NICOLE WEBSITE 5.jpg" aria-label="View framed memory: Date night"><span class="photo-number">05</span><span class="photo-image"><span class="photo-emoji">🌸</span></span><span class="photo-label">Date night</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🍰" data-memory-color="#f0c7d3" data-photo="NICOLE WEBSITE 6.jpg" aria-label="View framed memory: The best view"><span class="photo-number">06</span><span class="photo-image"><span class="photo-emoji">🍰</span></span><span class="photo-label">The best view</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🌙" data-memory-color="#d8c4ac" data-photo="NICOLE WEBSITE 7.jpg" aria-label="View framed memory: Silly moments"><span class="photo-number">07</span><span class="photo-image"><span class="photo-emoji">🌙</span></span><span class="photo-label">Silly moments</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🦋" data-memory-color="#cbdad1" data-photo="NICOLE WEBSITE 8.jpg" aria-label="View framed memory: Sunday kind of love"><span class="photo-number">08</span><span class="photo-image"><span class="photo-emoji">🦋</span></span><span class="photo-label">Sunday kind of love</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🌼" data-memory-color="#e8c99e" data-photo="NICOLE WEBSITE 9.jpg" aria-label="View framed memory: A favorite day"><span class="photo-number">09</span><span class="photo-image"><span class="photo-emoji">🌼</span></span><span class="photo-label">A favorite day</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🍒" data-memory-color="#e6b7b7" data-photo="NICOLE WEBSITE 10.jpg" aria-label="View framed memory: Us being us"><span class="photo-number">10</span><span class="photo-image"><span class="photo-emoji">🍒</span></span><span class="photo-label">Us being us</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="☁️" data-memory-color="#c7d7de" data-photo="NICOLE WEBSITE 11.jpg" aria-label="View framed memory: Sweet escapes"><span class="photo-number">11</span><span class="photo-image"><span class="photo-emoji">☁️</span></span><span class="photo-label">Sweet escapes</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="💌" data-memory-color="#e7d0bc" data-photo="NICOLE WEBSITE 12.jpg" aria-label="View framed memory: Big smiles"><span class="photo-number">12</span><span class="photo-image"><span class="photo-emoji">💌</span></span><span class="photo-label">Big smiles</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🌻" data-memory-color="#d5c1dc" data-photo="NICOLE WEBSITE 13.jpg" aria-label="View framed memory: Side by side"><span class="photo-number">13</span><span class="photo-image"><span class="photo-emoji">🌻</span></span><span class="photo-label">Side by side</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🕊️" data-memory-color="#eed39f" data-photo="NICOLE WEBSITE 14.jpg" aria-label="View framed memory: Tiny traditions"><span class="photo-number">14</span><span class="photo-image"><span class="photo-emoji">🕊️</span></span><span class="photo-label">Tiny traditions</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="🍑" data-memory-color="#d6cdb1" data-photo="NICOLE WEBSITE 15.jpg" aria-label="View framed memory: My happy place"><span class="photo-number">15</span><span class="photo-image"><span class="photo-emoji">🍑</span></span><span class="photo-label">My happy place</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="✨" data-memory-color="#eac3ce" data-photo="NICOLE WEBSITE 16.jpg" aria-label="View framed memory: More to come"><span class="photo-number">16</span><span class="photo-image"><span class="photo-emoji">✨</span></span><span class="photo-label">More to come</span></button>
+          <button class="photo-card" type="button" data-memory-title="Cutie pics" data-memory-art="❤️" data-memory-color="#d8b8b1" data-photo="NICOLE WEBSITE 17.jpg" aria-label="View framed memory: Always you"><span class="photo-number">17</span><span class="photo-image"><span class="photo-emoji">❤️</span></span><span class="photo-label">Always you</span></button>
+        </div>
+        <p class="gallery-note">luv ya lots.</p>
+      </section>
+      <footer>MADE WITH ALL MY LOVE <span aria-hidden="true">♡</span></footer>
+    </section>
+  </main>
+
+  <dialog class="letter-dialog" id="letter-dialog" aria-labelledby="letter-title">
+    <button class="dialog-close" id="close-letter" type="button" aria-label="Close letter">×</button>
+    <div class="letter-paper">
+      <p class="eyebrow">A NOTE FOR YOU</p>
+      <h2 id="letter-title">My Babyy,</h2>
+      <div class="letter-copy">
+        <p>Happy Anniversary & 18th my babyy,</p>
+        <p>I just wanted to make this website so that i can show you how much i appreciate and love you.</p>
+        <p>I'm a very lucky person to have been chosen by you, you don't know how much you have changed me as a person and my perspective in life. I am forever greatful for the chance that i have given in spending my life with you, and i hope this life will be a life that i can always be with you by your side, overcoming our hurdles together. I truly love you from the bottom of my heart Stephanie Nicole Dela Cruz Soriano.</p>
+        <p>I love you always, Nicolit.</p>
+      </div>
+      <div class="letter-footer"><span>Forever yours, Garreth</span></div>
+    </div>
+  </dialog>
+
+  <dialog class="memory-dialog" id="memory-dialog" aria-labelledby="memory-title">
+    <button class="dialog-close" id="close-memory" type="button" aria-label="Close memory">×</button>
+    <div class="memory-detail">
+      <div class="memory-frame">
+        <div class="memory-placeholder" id="memory-placeholder" aria-hidden="true"></div>
+      </div>
+      <div class="memory-caption-block">
+        <p class="eyebrow">A MOMENT TO KEEP</p>
+        <h2 id="memory-title">Our memory</h2>
+        <p id="memory-caption">A little moment, kept close.</p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
